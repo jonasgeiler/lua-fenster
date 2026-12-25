@@ -48,7 +48,7 @@ jobs:
           luarocks upload --temp-key "${{ secrets.LUAROCKS_API_KEY }}" "${rockspec}"
 
       - name: Draft release on GitHub
-        uses: softprops/action-gh-release@da05d552573ad5aba039eaac05058a918a7bf631 # v2.2.2
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
         with:
           draft: true
           generate_release_notes: true
